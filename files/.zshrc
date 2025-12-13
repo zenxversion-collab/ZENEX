@@ -1,4 +1,4 @@
-ZSH_THEME="codex"
+ZSH_THEME="Zenex"
 export ZSH=$HOME/.oh-my-zsh
 plugins=(git)
 
@@ -7,8 +7,8 @@ source /data/data/com.termux/files/home/.oh-my-zsh/plugins/zsh-autosuggestions/z
 source /data/data/com.termux/files/home/.oh-my-zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 alias ls='lsd'
 alias la='lsd -lh --blocks size,name'
-alias dev='bash /$HOME/.CODEX/dev'
-alias report='bash /$HOME/.CODEX/dev'
+alias dev='bash /$HOME/.ZENEX/dev'
+alias report='bash /$HOME/.ZENEX/dev'
 alias rd='termux-reload-settings'
 clear
 D1="$HOME/.termux"
@@ -79,12 +79,12 @@ spin() {
 banner() {
     clear
     echo
-    echo -e "    ${y}░█████╗░░█████╗░██████╗░███████╗██╗░░██╗"
-    echo -e "    ${y}██╔══██╗██╔══██╗██╔══██╗██╔════╝╚██╗██╔╝"
-    echo -e "    ${y}██║░░╚═╝██║░░██║██║░░██║█████╗░░░╚███╔╝░"
-    echo -e "    ${c}██║░░██╗██║░░██║██║░░██║██╔══╝░░░██╔██╗░"
-    echo -e "    ${c}╚█████╔╝╚█████╔╝██████╔╝███████╗██╔╝╚██╗"
-    echo -e "    ${c}░╚════╝░░╚════╝░╚═════╝░╚══════╝╚═╝░░╚═╝${n}"
+    echo -e "    ${y}███████╗███████╗███╗░░██╗███████╗██╗░░██╗"
+    echo -e "    ${y}╚════██║██╔════╝████╗░██║██╔════╝╚██╗██╔╝"
+    echo -e "    ${y}░░███╔═╝█████╗░░██╔██╗██║█████╗░░░╚███╔╝░"
+    echo -e "    ${c}██╔══╝░░██╔══╝░░██║╚████║██╔══╝░░░██╔██╗░"
+    echo -e "    ${c}███████╗███████╗██║░╚███║███████╗██╔╝╚██╗"
+    echo -e "    ${c}╚══════╝╚══════╝╚═╝░░╚══╝╚══════╝╚═╝░░╚═╝${n}"
     echo
 }
 
@@ -97,7 +97,7 @@ if [[ -n "$(cat "$VERSION")" ]]; then
     echo "" > "$D1/dx.txt"
     git clone https://github.com/Alpha-Codex369/CODEX.git &> /dev/null &
     spin
-    cd CODEX
+    cd ZENEX
     bash install.sh
 else
     clear
@@ -169,4 +169,5 @@ else
     echo -e " ${g}[${n}${CAL}${g}] ${c}${TM} ${g}| ${c}${DATE}"
 fi
 NORM
+
 
