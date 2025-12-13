@@ -20,7 +20,7 @@ apt upgrade -y
 pkg install git -y
 ```
 ```
-git clone https://github.com/Alpha-Codex369/CODEX.git
+git clone https://github.com/zenxversion-collab/ZENEX.git
 ```
 ```
 cd CODEX/
