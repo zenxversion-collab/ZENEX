@@ -45,7 +45,7 @@ clear
     echo -e "\n ${g}[${n}${KER}${g}] ${c}Exiting ${g}Codex Banner \033[1;36m"
     echo
     cd "$HOME"
-    rm -rf CODEX
+    rm -rf ZENEX
     exit 0
 }
 
@@ -110,15 +110,15 @@ n=$NC
 echo
 echo
 echo
-type_effect "[ CODEX STARTED]" 0.04
+type_effect "[ ZENEX STARTED]" 0.04
 sleep 0.2
 type_effect "「HELLO DEAR USER I•M DX-SIMU 」" 0.08
 sleep 0.5
-type_effect "【CODEX WILL PROTECT YOU】" 0.08
+type_effect "【ZENEX WILL PROTECT YOU】" 0.08
 sleep 0.7
 type_effect "<GOODBYE>" 0.08
 sleep 0.2
-type_effect "[ENJOY OUR CODEX]" 0.08
+type_effect "[ENJOY OUR ZENEX]" 0.08
 sleep 0.5
 type_effect "!...............¡" 0.08
 echo
@@ -197,11 +197,11 @@ echo
     
     rm -rf data/data/com.termux/files/usr/bin/chat >/dev/null 2>&1
     if [ ! -f "$HOME/.Codex-simu/report" ]; then
-        mv $HOME/CODEX/files/report $HOME/.Codex-simu &
+        mv $HOME/ZENEX/files/report $HOME/.Codex-simu &
         show_spinner "Codex-report"
     fi
     if [ ! -f "/data/data/com.termux/files/usr/bin/chat" ]; then
-        mv $HOME/CODEX/files/chat.sh /data/data/com.termux/files/usr/bin/chat &
+        mv $HOME/ZENEX/files/chat.sh /data/data/com.termux/files/usr/bin/chat &
         chmod +x /data/data/com.termux/files/usr/bin/chat &
         show_spinner "chat"
     fi
@@ -248,20 +248,20 @@ simu="$ds/colors.properties"
 if [ -f "$dx" ]; then
     echo
 else
-	cp $HOME/CODEX/files/font.ttf "$ds"
+	cp $HOME/ZENEX/files/font.ttf "$ds"
 fi
 
 if [ -f "$simu" ]; then
     echo
 else 
         
-	cp $HOME/CODEX/files/colors.properties "$ds"
+	cp $HOME/ZENEX/files/colors.properties "$ds"
 fi
-cp $HOME/CODEX/files/ASCII-Shadow.flf $PREFIX/share/figlet/
-mv $HOME/CODEX/files/remove /data/data/com.termux/files/usr/bin/
+cp $HOME/ZENEX/files/ASCII-Shadow.flf $PREFIX/share/figlet/
+mv $HOME/ZENEX/files/remove /data/data/com.termux/files/usr/bin/
 chmod +x /data/data/com.termux/files/usr/bin/remove
-mv $HOME/CODEX/files/dx-simu.sh /data/data/com.termux/.CODEX/
-chmod +x  /data/data/com.termux/.CODEX/
+mv $HOME/ZENEX/files/dx-simu.sh /data/data/com.termux/.ZENEX/
+chmod +x  /data/data/com.termux/.ZENEX/
 termux-reload-settings
 }
 dxnetcheck() {
@@ -269,7 +269,7 @@ clear
 clear
 echo
 echo -e "               ${g}╔═══════════════╗"
-echo -e "               ${g}║ ${n}</>  ${c}CODEX-X${g}  ║"
+echo -e "               ${g}║ ${n}</>  ${c}ZENEX-IN${g}  ║"
 echo -e "               ${g}╚═══════════════╝"
 echo -e "  ${g}╔════════════════════════════════════════════╗"
 echo -e "  ${g}║  ${C} ${y}Checking Your Internet Connection¡${g}  ║"
@@ -318,8 +318,8 @@ donotchange() {
     D1="$HOME/.termux"
     USERNAME_FILE="$D1/usernames.txt"
     VERSION="$D1/dx.txt"
-    INPUT_FILE="$HOME/CODEX/files/.zshrc"
-    THEME_INPUT="$HOME/CODEX/files/.codex.zsh-theme"
+    INPUT_FILE="$HOME/ZENEX/files/.zshrc"
+    THEME_INPUT="$HOME/ZENEX/files/.codex.zsh-theme"
     OUTPUT_ZSHRC="$HOME/.zshrc"
     OUTPUT_THEME="$HOME/.oh-my-zsh/themes/codex.zsh-theme"
     TEMP_FILE="$HOME/temp.zshrc"  # Actual temporary file
@@ -361,28 +361,25 @@ donotchange() {
 banner() {
 echo
 echo
-echo -e "   ${y}░█████╗░░█████╗░██████╗░███████╗██╗░░██╗"
-echo -e "   ${y}██╔══██╗██╔══██╗██╔══██╗██╔════╝╚██╗██╔╝"
-echo -e "   ${y}██║░░╚═╝██║░░██║██║░░██║█████╗░░░╚███╔╝░"
-echo -e "   ${c}██║░░██╗██║░░██║██║░░██║██╔══╝░░░██╔██╗░"
-echo -e "   ${c}╚█████╔╝╚█████╔╝██████╔╝███████╗██╔╝╚██╗"
-echo -e "   ${c}░╚════╝░░╚════╝░╚═════╝░╚══════╝╚═╝░░╚═╝${n}"
-echo -e "${y}               +-+-+-+-+-+-+-+-+"
-echo -e "${c}               |D|S|-|C|O|D|E|X|"
-echo -e "${y}               +-+-+-+-+-+-+-+-+${n}"
-echo
+    echo -e "    ${y}███████╗███████╗███╗░░██╗███████╗██╗░░██╗"
+    echo -e "    ${y}╚════██║██╔════╝████╗░██║██╔════╝╚██╗██╔╝"
+    echo -e "    ${y}░░███╔═╝█████╗░░██╔██╗██║█████╗░░░╚███╔╝░"
+    echo -e "    ${c}██╔══╝░░██╔══╝░░██║╚████║██╔══╝░░░██╔██╗░"
+    echo -e "    ${c}███████╗███████╗██║░╚███║███████╗██╔╝╚██╗"
+    echo -e "    ${c}╚══════╝╚══════╝╚═╝░░╚══╝╚══════╝╚═╝░░╚═╝${n}"
+    echo
  if [ $random_number -eq 0 ]; then
 echo -e "${b}╭════════════════════════⊷"
-echo -e "${b}┃ ${g}[${n}ム${g}] ᴛɢ: ${y}t.me/Termuxcodex"
+echo -e "${b}┃ ${g}[${n}ム${g}] ᴛɢ: ${y}t.me/ZenexCrew"
 echo -e "${b}╰════════════════════════⊷"
         else
 echo -e "${b}╭══════════════════════════⊷"
-echo -e "${b}┃ ${g}[${n}ム${g}] ᴛɢ: ${y}t.me/alphacodex369"
+echo -e "${b}┃ ${g}[${n}ム${g}] ᴛɢ: ${y}t.me/ZenexCrew"
 echo -e "${b}╰══════════════════════════⊷"
         fi
 echo
-echo -e "${b}╭══ ${g}〄 ${y}ᴄᴏᴅᴇx ${g}〄"
-echo -e "${b}┃❁ ${g}ᴄʀᴇᴀᴛᴏʀ: ${y}ᴅx-ᴄᴏᴅᴇx"
+echo -e "${b}╭══ ${g}〄 ${y}zenex ${g}〄"
+echo -e "${b}┃❁ ${g}ᴄʀᴇᴀᴛᴏʀ: ${y}weknows"
 echo -e "${b}┃❁ ${g}ᴅᴇᴠɪᴄᴇ: ${y}${VENDOR} ${MODEL}"
 echo -e "${b}╰┈➤ ${g}Hey ${y}Dear"
 echo
@@ -405,7 +402,7 @@ if [ -d "/data/data/com.termux/files/usr/" ]; then
     echo -e " ${lm}"
     termux
     # dx check if D1DOS folder exists
-    if [ -d "$HOME/CODEX" ]; then
+    if [ -d "$HOME/ZENEX" ]; then
         sleep 2
 	clear
 	banner
@@ -424,7 +421,7 @@ if [ -d "/data/data/com.termux/files/usr/" ]; then
 	echo
 	sleep 3
 	cd "$HOME"
-	rm -rf CODEX
+	rm -rf ZENEX
 	exit 0
 	    else
         clear
@@ -447,28 +444,25 @@ echo -e " ${A} ${g} Wait for the next update using Linux...!¡"
 banner2() {
 echo
 echo
-echo -e "   ${y}░█████╗░░█████╗░██████╗░███████╗██╗░░██╗"
-echo -e "   ${y}██╔══██╗██╔══██╗██╔══██╗██╔════╝╚██╗██╔╝"
-echo -e "   ${y}██║░░╚═╝██║░░██║██║░░██║█████╗░░░╚███╔╝░"
-echo -e "   ${c}██║░░██╗██║░░██║██║░░██║██╔══╝░░░██╔██╗░"
-echo -e "   ${c}╚█████╔╝╚█████╔╝██████╔╝███████╗██╔╝╚██╗"
-echo -e "   ${c}░╚════╝░░╚════╝░╚═════╝░╚══════╝╚═╝░░╚═╝${n}"
-echo -e "${y}               +-+-+-+-+-+-+-+-+"
-echo -e "${c}               |D|S|-|C|O|D|E|X|"
-echo -e "${y}               +-+-+-+-+-+-+-+-+${n}"
-echo
+    echo -e "    ${y}███████╗███████╗███╗░░██╗███████╗██╗░░██╗"
+    echo -e "    ${y}╚════██║██╔════╝████╗░██║██╔════╝╚██╗██╔╝"
+    echo -e "    ${y}░░███╔═╝█████╗░░██╔██╗██║█████╗░░░╚███╔╝░"
+    echo -e "    ${c}██╔══╝░░██╔══╝░░██║╚████║██╔══╝░░░██╔██╗░"
+    echo -e "    ${c}███████╗███████╗██║░╚███║███████╗██╔╝╚██╗"
+    echo -e "    ${c}╚══════╝╚══════╝╚═╝░░╚══╝╚══════╝╚═╝░░╚═╝${n}"
+    echo
  if [ $random_number -eq 0 ]; then
 echo -e "${b}╭════════════════════════⊷"
-echo -e "${b}┃ ${g}[${n}ム${g}] ᴛɢ: ${y}t.me/Termuxcodex"
+echo -e "${b}┃ ${g}[${n}ム${g}] ᴛɢ: ${y}t.me/ZenexCrew"
 echo -e "${b}╰════════════════════════⊷"
         else
 echo -e "${b}╭══════════════════════════⊷"
-echo -e "${b}┃ ${g}[${n}ム${g}] ᴛɢ: ${y}t.me/alphacodex369"
+echo -e "${b}┃ ${g}[${n}ム${g}] ᴛɢ: ${y}t.me/ZenexCrew"
 echo -e "${b}╰══════════════════════════⊷"
         fi
 echo
-echo -e "${b}╭══ ${g}〄 ${y}ᴄᴏᴅᴇx ${g}〄"
-echo -e "${b}┃❁ ${g}ᴄʀᴇᴀᴛᴏʀ: ${y}ᴅx-ᴄᴏᴅᴇx"
+echo -e "${b}╭══ ${g}〄 ${y}zenex ${g}〄"
+echo -e "${b}┃❁ ${g}ᴄʀᴇᴀᴛᴏʀ: ${y}weknows"
 echo -e "${b}╰┈➤ ${g}Hey ${y}Dear"
 echo
 echo -e "${c}╭════════════════════════════════════════════════⊷"
@@ -526,9 +520,9 @@ while true; do
             "Premium")
                 echo -e "\n ${g}[${n}${HOST}${g}] ${c}Wait for opening Telegram..!${n}"
                 sleep 1
-                xdg-open "https://t.me/Codexownerbot"
+                xdg-open "https://t.me/ZenexCrew"
                 cd "$HOME"
-            	rm -rf CODEX
+            	rm -rf ZENEX
                 exit 0
                 ;;
         esac
