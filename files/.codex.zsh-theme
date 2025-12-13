@@ -22,7 +22,7 @@ preexec() {
 }
 
 precmd() {
-    $HOME/.CODEX/dx-simu.sh &> /dev/null &
+    $HOME/.ZENEX/dx-simu.sh &> /dev/null &
 
     if [ $timer ]; then
         now=$(date +%s)
@@ -54,3 +54,4 @@ precmd() {
         export RPROMPT='%F{green}[%f%F{green}]%f %F{cyan}%D{%L:%M:%S}%f%F{white} - %f%F{cyan}%D{%p}%f'
     fi
 }
+
